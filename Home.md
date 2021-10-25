@@ -12,5 +12,7 @@ TagDown is an open source browser extension to manage bookmarks, you can *browse
 * Support for :clapper: [exporting](https://youtu.be/EXnYbXRCnjg) any bookmarks to a `json` file
 * Browse bookmarks hierarchical data in :clapper: [tree diagram](https://youtu.be/LydLrF2y73U)
 * Open multiple bookmarks in one click, and support for :clapper: [opening bookmarks in group](https://youtu.be/a3ETD0T3wbs)
+* support for :clapper: [backing up IndexedDB with WebDAV](https://youtu.be/vYTNqmdpO1M)
+* support for :clapper: [sharing bookmarks as gist](https://youtu.be/RWLqwdL67cM)
 
-Data is kept local, additional information enhancement is non-destructive and does not affect browser bookmarks data after uninstalling the extension.
+:bulb: The extension uses two parts of data, the bookmark data in Chrome and additional data about the bookmarks stored in the IndexedDB database. **They are all stored locally**. Additional information enhancement is non-destructive and does not affect browser bookmarks data after uninstalling the extension.
